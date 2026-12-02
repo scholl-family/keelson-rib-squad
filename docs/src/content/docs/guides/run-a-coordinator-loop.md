@@ -167,7 +167,7 @@ The status on the first line is one of seven terminal outcomes:
 | `done` | The goal was met, and, for a coding run, review and verification both cleared. |
 | `gave-up` | The loop exhausted its re-plan budget without resolving. |
 | `max-rounds` | It hit the round ceiling before finishing. |
-| `max-tokens` | Cumulative usage crossed the run's token budget. |
+| `max-tokens` | Cumulative usage reached the run's token budget. |
 | `verification-failed` | A verify command kept failing at the done gate past its retry ceiling. |
 | `change-quality-failed` | A change kept tripping the done gate's regression checks (a net-deleted test, a suppressed lint or type error) past its retry ceiling. |
 | `aborted` | The run was stopped — by the operator, or by reconciling a ledger whose driver died without writing a verdict. |

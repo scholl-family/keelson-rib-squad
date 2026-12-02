@@ -87,7 +87,7 @@ The loop does not run forever. It stops on its own once any of these hold:
   proportional to its own budget. That keeps a nearly-finished run from
   terminating with mergeable work stranded behind an unresolved review.
 - **It runs out of tokens.** A run given a cumulative token budget halts once
-  usage crosses it — the token analogue of the round ceiling.
+  usage reaches it — the token analogue of the round ceiling.
 - **It gives up.** Repeated stalls force a re-plan; if the loop keeps stalling after
   it has already spent its re-plan budget, it stops rather than looping forever on a
   goal it cannot make progress toward.

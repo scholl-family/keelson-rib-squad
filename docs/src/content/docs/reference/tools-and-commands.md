@@ -59,7 +59,7 @@ A few schemas carry constraints or defaults worth stating exactly:
   rounds the loop can run; `maxStall` and `maxResets` cap how much
   no-progress churn it tolerates before giving up. `maxTokens` is the token
   analogue of `maxRounds`: a cumulative budget for the whole run, which halts
-  with a `max-tokens` status when usage crosses it. `verify`'s items are shell
+  with a `max-tokens` status when usage reaches it. `verify`'s items are shell
   commands executed via `bash -c` in the project root, not prose acceptance
   criteria — a prose item typically fails (often exit 127). When the operator supplies
   no explicit `verify` commands, the tool auto-detects `check`, `typecheck`,

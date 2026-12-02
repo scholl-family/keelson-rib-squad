@@ -80,7 +80,7 @@ operator can pour into any one of them.
 
 **A token budget bounds the run's appetite.** The coordinate tool exposes
 `maxTokens`, a cumulative budget for the whole run. Provider-reported usage rides
-back on each settled turn and accumulates in the ledger; once the total crosses
+back on each settled turn and accumulates in the ledger; once the total reaches
 the budget the run halts with a `max-tokens` status, the token analogue of the
 round ceiling. It is opt-in — a run started without one is bounded by rounds
 alone — and it is a ceiling on consumption, not a price. A provider that reports
