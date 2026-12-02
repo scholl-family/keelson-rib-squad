@@ -110,7 +110,8 @@ imports the domain logic from the modules under `src/`. The recurring shapes:
 - `src/cast.ts` + `src/casting/` — auto-cast a team and assign themed identities.
 - `src/member-store.ts` — file-based member persistence (one dir per member).
 - `src/paths.ts` / `src/scope.ts` — the per-project scope model and data-home
-  resolution; `src/runs-store.ts` — archived run ledgers.
+  resolution; `src/runs-store.ts` — archived run ledgers; `src/rollback*.ts` —
+  rollback preview + store.
 - `src/policies.ts` / `src/forbidden.ts` — the governance floor; `src/memory.ts`
   — the governed decision-ledger seam; `src/compose.ts` — system-prompt stacking
   + `buildSeedFor`.
