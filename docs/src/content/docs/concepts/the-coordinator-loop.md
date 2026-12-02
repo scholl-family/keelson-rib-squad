@@ -113,8 +113,8 @@ while it works. The panel updates on its own while a run is active: a round coun
 a findings count, and how often the loop has stalled or replanned; the current goal
 and plan; the most recent findings; and, while a step is executing, a card naming who
 is acting and what they are doing. Once any work has been attributed, a **Minds**
-section gives each member that worked its own lane: the provider behind it, how many
-turns it took, what they cost, and its latest act.
+section gives each member that worked its own lane: how many turns it took and in
+which rounds, the provider behind it, and its input and output tokens.
 
 If the manager decides the current roster lacks a capability the goal needs, the
 panel surfaces that as a recommendation, not an action: nothing casts a new member on

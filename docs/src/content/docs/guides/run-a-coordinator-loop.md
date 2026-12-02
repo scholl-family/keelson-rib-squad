@@ -102,9 +102,9 @@ render the same durable ledger. While a run is active, in order:
 - **Verification**: appears only once a done-gate command check has actually run.
 - **Abandoned, do not resume**: steps swept off a plan the last time it re-planned, if any.
 - **Team gaps, consider casting**: roster capability gaps the manager flagged, if any.
-- **Minds**: one lane per member that has worked — its provider, how many turns
-  it has taken, what they cost, and its latest act. Harness-side coordinator and
-  gate entries stay out of it.
+- **Minds**: one lane per member that has worked — its turns and the rounds they
+  fell in, its provider, and its input and output tokens. Harness-side coordinator
+  and gate entries stay out of it.
 - **In flight**: a single card that appears only while a step is actively
   executing, naming the member, the action (`coding`, `authoring a workflow`, or
   `working`), and the instruction. It disappears the instant the step returns.
